@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient definitions -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e1b4b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#312e81;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#a5b4fc;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#818cf8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6366f1;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#06b6d4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0891b2;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Animated gradient for flowing effect -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%" gradientTransform="rotate(45)">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:0.3">
+        <animate attributeName="offset" values="-1;1;-1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" style="stop-color:#a855f7;stop-opacity:0.4">
+        <animate attributeName="offset" values="-1;1;-1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:0.3">
+        <animate attributeName="offset" values="-1;1;-1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Pulse animation for dots -->
+    <radialGradient id="pulseGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:0.8">
+        <animate attributeName="stop-opacity" values="0.8;0.2;0.8" dur="3s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:0">
+        <animate attributeName="stop-opacity" values="0;0.4;0" dur="3s" repeatCount="indefinite"/>
+      </stop>
+    </radialGradient>
+
+    <!-- Floating particles animation -->
+    <style><![CDATA[
+      @keyframes floatUp {
+        0% { transform: translateY(0) scale(1); opacity: 0.6; }
+        50% { opacity: 1; }
+        100% { transform: translateY(-320px) scale(0.5); opacity: 0; }
+      }
+      @keyframes floatUpSlow {
+        0% { transform: translateY(0) scale(0.8); opacity: 0.4; }
+        50% { opacity: 0.8; }
+        100% { transform: translateY(-320px) scale(0.3); opacity: 0; }
+      }
+      @keyframes shimmer {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(200%); }
+      }
+      @keyframes pulseRing {
+        0% { r: 10; opacity: 0.6; }
+        100% { r: 60; opacity: 0; }
+      }
+      @keyframes orbit {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes gradientShift {
+        0%, 100% { stop-color: #22d3ee; }
+        33% { stop-color: #a855f7; }
+        66% { stop-color: #f472b6; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+
+  <!-- Animated flowing background lines -->
+  <g opacity="0.15">
+    <line x1="0" y1="50" x2="1200" y2="50" stroke="url(#flowGradient)" stroke-width="2">
+      <animate attributeName="y1" values="50;45;50" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="50;55;50" dur="6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="120" x2="1200" y2="120" stroke="url(#flowGradient)" stroke-width="1.5">
+      <animate attributeName="y1" values="120;115;120" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="120;125;120" dur="7s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="190" x2="1200" y2="190" stroke="url(#flowGradient)" stroke-width="1">
+      <animate attributeName="y1" values="190;185;190" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="190;195;190" dur="8s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="260" x2="1200" y2="260" stroke="url(#flowGradient)" stroke-width="1.5">
+      <animate attributeName="y1" values="260;255;260" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="260;265;260" dur="5s" repeatCount="indefinite"/>
+    </line>
+  </g>
+
+  <!-- Floating geometric particles -->
+  <g filter="url(#blur)">
+    <!-- Particle 1 -->
+    <circle cx="100" cy="300" r="8" fill="url(#pulseGradient)">
+      <animate attributeName="cy" values="300;-20;300" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="100;120;80;100" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 2 -->
+    <circle cx="300" cy="300" r="6" fill="#fbbf24" opacity="0.5">
+      <animate attributeName="cy" values="300;-20;300" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="300;330;270;300" dur="15s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 3 -->
+    <circle cx="500" cy="300" r="10" fill="#22d3ee" opacity="0.4">
+      <animate attributeName="cy" values="300;-20;300" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="500;520;480;500" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 4 -->
+    <circle cx="700" cy="300" r="7" fill="#a855f7" opacity="0.5">
+      <animate attributeName="cy" values="300;-20;300" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="700;730;670;700" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 5 -->
+    <circle cx="900" cy="300" r="9" fill="#f472b6" opacity="0.4">
+      <animate attributeName="cy" values="300;-20;300" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="900;920;880;900" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 6 -->
+    <circle cx="1100" cy="300" r="5" fill="#22d3ee" opacity="0.5">
+      <animate attributeName="cy" values="300;-20;300" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="1100;1120;1080;1100" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 7 -->
+    <circle cx="200" cy="300" r="6" fill="#fbbf24" opacity="0.3">
+      <animate attributeName="cy" values="300;-20;300" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="200;230;170;200" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 8 -->
+    <circle cx="400" cy="300" r="8" fill="#a855f7" opacity="0.3">
+      <animate attributeName="cy" values="300;-20;300" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="400;430;370;400" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 9 -->
+    <circle cx="600" cy="300" r="7" fill="#f472b6" opacity="0.3">
+      <animate attributeName="cy" values="300;-20;300" dur="17s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="600;630;570;600" dur="17s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 10 -->
+    <circle cx="800" cy="300" r="5" fill="#22d3ee" opacity="0.3">
+      <animate attributeName="cy" values="300;-20;300" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="800;830;770;800" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 11 -->
+    <circle cx="1000" cy="300" r="9" fill="#fbbf24" opacity="0.3">
+      <animate attributeName="cy" values="300;-20;300" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="1000;1030;970;1000" dur="11s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Animated orbiting rings around center -->
+  <g transform="translate(600,150)">
+    <circle cx="0" cy="0" r="10" fill="none" stroke="url(#accentGradient)" stroke-width="1.5" opacity="0.3">
+      <animate attributeName="r" values="10;80;10" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0;0.3" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="10" fill="none" stroke="url(#accentGradient)" stroke-width="1" opacity="0.2">
+      <animate attributeName="r" values="10;100;10" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0;0.2" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="10" fill="none" stroke="#fbbf24" stroke-width="1" opacity="0.2">
+      <animate attributeName="r" values="10;120;10" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0;0.2" dur="12s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Grid pattern overlay -->
+  <g opacity="0.03">
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+  </g>
+
+  <!-- Top accent line with shimmer -->
+  <g>
+    <line x1="150" y1="80" x2="1050" y2="80" stroke="url(#accentGradient)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    <line x1="150" y1="80" x2="1050" y2="80" stroke="url(#accentGradient)" stroke-width="1" stroke-linecap="round" opacity="0.8">
+      <animate attributeName="stroke-dasharray" values="0,900;900,0;0,900" dur="4s" repeatCount="indefinite"/>
+    </line>
+  </g>
+
+  <!-- Main Title - FOREGROUND -->
+  <text x="600" y="135" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" 
+        font-size="52" font-weight="800" fill="url(#titleGradient)" 
+        style="letter-spacing: -1px; paint-order: stroke fill;">
+    <textPath href="#titlePath" startOffset="50%" text-anchor="middle">Performance &amp; Talent Management</textPath>
+  </text>
+  <path id="titlePath" d="M 150 135 Q 600 125 1050 135" fill="none"/>
+
+  <!-- Subtitle - FOREGROUND -->
+  <text x="600" y="185" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" 
+        font-size="20" font-weight="400" fill="url(#subtitleGradient)" 
+        style="letter-spacing: 0.5px;">
+    Curated SaaS Platforms &amp; Open-Source HRMS for Reviews, Goals, Feedback &amp; Talent Development
+  </text>
+
+  <!-- Bottom accent line with shimmer -->
+  <g>
+    <line x1="150" y1="220" x2="1050" y2="220" stroke="url(#accentGradient)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    <line x1="150" y1="220" x2="1050" y2="220" stroke="url(#accentGradient)" stroke-width="1" stroke-linecap="round" opacity="0.8">
+      <animate attributeName="stroke-dasharray" values="0,900;900,0;0,900" dur="4s" repeatCount="indefinite"/>
+    </line>
+  </g>
+
+  <!-- Decorative badges/pills - FOREGROUND -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">
+    <!-- Badge 1 -->
+    <g transform="translate(280, 245)">
+      <rect x="-50" y="-14" width="100" height="28" rx="14" fill="rgba(34, 211, 238, 0.15)" stroke="#22d3ee" stroke-width="1.5">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="0" y="4" text-anchor="middle" fill="#22d3ee">SaaS Platforms</text>
+    </g>
+    <!-- Badge 2 -->
+    <g transform="translate(600, 245)">
+      <rect x="-55" y="-14" width="110" height="28" rx="14" fill="rgba(168, 85, 247, 0.15)" stroke="#a855f7" stroke-width="1.5">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="0" y="4" text-anchor="middle" fill="#a855f7">Open Source HRMS</text>
+    </g>
+    <!-- Badge 3 -->
+    <g transform="translate(920, 245)">
+      <rect x="-50" y="-14" width="100" height="28" rx="14" fill="rgba(251, 191, 36, 0.15)" stroke="#fbbf24" stroke-width="1.5">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="0" y="4" text-anchor="middle" fill="#fbbf24">Reviews &amp; Goals</text>
+    </g>
+  </g>
+
+  <!-- Version/Date indicator - FOREGROUND -->
+  <text x="1150" y="285" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" 
+        font-size="11" font-weight="500" fill="rgba(148, 163, 184, 0.7)">
+    Updated Dec 2026 • v2.0
+  </text>
+
+  <!-- Corner decorative elements -->
+  <g opacity="0.4">
+    <!-- Top-left corner -->
+    <path d="M 40 40 L 40 80 M 40 40 L 80 40" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" fill="none">
+      <animate attributeName="stroke-dashoffset" values="0;40;0" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <!-- Top-right corner -->
+    <path d="M 1160 40 L 1160 80 M 1160 40 L 1120 40" stroke="#a855f7" stroke-width="2" stroke-linecap="round" fill="none">
+      <animate attributeName="stroke-dashoffset" values="0;40;0" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <!-- Bottom-left corner -->
+    <path d="M 40 260 L 40 220 M 40 260 L 80 260" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" fill="none">
+      <animate attributeName="stroke-dashoffset" values="0;40;0" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <!-- Bottom-right corner -->
+    <path d="M 1160 260 L 1160 220 M 1160 260 L 1120 260" stroke="#f472b6" stroke-width="2" stroke-linecap="round" fill="none">
+      <animate attributeName="stroke-dashoffset" values="0;40;0" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
