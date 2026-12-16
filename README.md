@@ -25,7 +25,7 @@
   
   <!-- Center badges -->
   <a href="https://github.com/ishandutta2007/Awesome-Performance-Talent-Management/stargazers">
-    <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Performance-Talent-Management?style=flat-square&logo=github&color=gold" alt="GitHub Stars" />
+    <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Performance-Talent-Management?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" />
   </a>
   <a href="https://github.com/ishandutta2007/Awesome-Performance-Talent-Management/forks">
     <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Performance-Talent-Management?style=flat-square&logo=github&color=blue" alt="GitHub Forks" />
@@ -75,7 +75,7 @@ The **Performance & Talent Management software market** is estimated at **$10.5B
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | Stars | Description | License | Language |
+| Project | GitHub_Stars | Description | License | Language |
 |---------|-------|-------------|---------|----------|
 | **[Odoo HR](https://github.com/odoo/odoo)** | [![Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Complete modular ERP suite (LGPL-3.0) with recruitment pipeline, employee directory, leaves, expenses, and **appraisal workflows**. Best for organizations already on Odoo wanting HR and appraisals in one ERP. | LGPL-3.0 | Python |
 | **[Frappe HR](https://github.com/frappe/hrms)** | [![Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) | Open-source HR & payroll platform (GPL-3.0) with **appraisal cycles**, goal tracking, and performance management alongside attendance, leave, and payroll. 100% open-source with ERPNext integration. | GPL-3.0 | Python |
@@ -87,7 +87,7 @@ The **Performance & Talent Management software market** is estimated at **$10.5B
 | **[MintHCM](https://github.com/mintHCM/mintHCM)** | [![Stars](https://img.shields.io/github/stars/mintHCM/mintHCM?style=social&color=white)](https://github.com/mintHCM/mintHCM/stargazers) | "CRM reinvented for HR" (AGPL-3.0) focusing on **talent skills inventory**, employee relationship tracking, recruitment, and onboarding. No dedicated review cycle module surfaced. | AGPL-3.0 | PHP |
 | **[HRKit](https://pypi.org/project/hrkit/)** | [![PyPI](https://img.shields.io/pypi/v/hrkit?style=flat-square&color=blue)](https://pypi.org/project/hrkit/) | Local-first HR app (Python + SQLite, AGPL-3.0) with **Performance module** covering review cycles, rubric scoring, comments, and status tracking. Runs entirely on HR person's laptop—no server, no Docker, no cloud. | AGPL-3.0 | Python |
 
-> **Star counts** fetched December 2026. Badges link directly to each project's stargazers page. Table sorted by stars descending.
+> **Stars_Counts** fetched December 2026. Badges link directly to each project's stargazers page. Table sorted by GitHub_Stars descending.
 
 ### 📦 Additional Strong Open-Source Options
 
@@ -105,7 +105,7 @@ For **performance integrated with a full HR/payroll suite**, **Frappe HR** (appr
 
 1. **Fork** the repo.
 2. **Add/edit entries** in `README.md` (follow existing format).
-3. **Include**: name, link, 1–2 sentence description, pricing (SaaS) or stars (OSS), and whether it's SaaS or open-source.
+3. **Include**: name, link, 1–2 sentence description, pricing (SaaS) or GitHub_Stars (OSS), and whether it's SaaS or open-source.
 4. **Submit PR** with a short explanation.
 
 ⭐ **Star the repo** if you find it useful!
