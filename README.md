@@ -1,6 +1,6 @@
 # Awesome-Performance-Talent-Management
 
-# Top Performance & Talent Management Ecosystem
+## Top Performance & Talent Management Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Reviews, Goals, Feedback & Self-Hosted HRMS Foundations*  
